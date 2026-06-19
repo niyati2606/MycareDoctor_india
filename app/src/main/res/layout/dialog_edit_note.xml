@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/_20sdp"
+    android:paddingBottom="@dimen/_18sdp"
+    android:paddingStart="@dimen/_22sdp"
+    android:paddingEnd="@dimen/_22sdp"
+    android:background="@drawable/bg_rounded_coner_white">
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/edit_Note"
+        android:textColor="@color/colorPrimary"
+        android:textSize="@dimen/_13sdp"
+        android:fontFamily="@font/roboto_bold" />
+
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@+id/edt_note"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/writeANote"
+        android:textColor="@color/colorAccent"
+        android:text="@string/sed_ut_perspiciatis_unde_omnis_iste_natus_error_sed_ut_perspiciatis_unde_omnis_iste_natus_error_sed_ut_perspiciatis_unde_omnis_iste_natus_error_sed_ut_perspiciatis_unde_omnis_iste_natus_error"
+        android:textSize="@dimen/_10sdp"
+        android:singleLine="false"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:paddingStart="@dimen/_2sdp"
+        android:paddingEnd="@dimen/_2sdp"
+        android:background="@android:color/transparent"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:background="@color/lightgrey"
+        android:layout_marginTop="@dimen/_5sdp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_13sdp"
+        android:layout_marginStart="@dimen/_8sdp"
+        android:layout_marginEnd="@dimen/_8sdp"
+        android:orientation="horizontal">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/btn_submit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/submit"
+            android:background="@drawable/button_border"
+            app:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_10sdp"
+            android:fontFamily="@font/roboto_regular"
+            android:gravity="center"
+            android:layout_marginEnd="@dimen/_5sdp"
+            android:padding="@dimen/_7sdp"
+            android:layout_weight="1"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/btn_cancel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/cancel"
+            android:background="@drawable/border_blue"
+            app:textAllCaps="true"
+            android:layout_marginStart="@dimen/_7sdp"
+            android:textColor="@color/colorPrimary"
+            android:textSize="@dimen/_10sdp"
+            android:gravity="center"
+            android:padding="@dimen/_7sdp"
+            android:fontFamily="@font/roboto_regular"
+            android:layout_weight="1"/>
+
+    </LinearLayout>
+
+</LinearLayout>

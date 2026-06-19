@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/row"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/_10sdp">
+
+    <RelativeLayout
+        android:id="@+id/llItem"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/img_Pharmacy"
+            android:layout_width="@dimen/_50sdp"
+            android:layout_height="@dimen/_50sdp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_pdf" />
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_toEndOf="@+id/img_Pharmacy">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txt_status"
+                android:layout_width="@dimen/_65sdp"
+                android:layout_height="23dp"
+                android:visibility="gone"
+                android:layout_alignParentEnd="true"
+                android:background="@drawable/btn_rounded_coner_green"
+                android:fontFamily="@font/roboto_regular"
+                android:text="@string/not_redeem"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_9sdp"
+                android:gravity="center"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txt_Prescription_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="@dimen/_5sdp"
+                android:fontFamily="@font/roboto_regular"
+                android:text=""
+                android:textColor="@color/colorPrimary"
+                android:textSize="@dimen/_13sdp" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txt_patient"
+                android:layout_width="@dimen/_60sdp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/txt_Prescription_name"
+                android:fontFamily="@font/roboto_regular"
+                android:text="@string/start_Date"
+                android:textColor="@color/colorPrimary"
+                android:textSize="@dimen/_9sdp" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txt_patient_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/txt_Prescription_name"
+                android:layout_toEndOf="@+id/txt_patient"
+                android:fontFamily="@font/roboto_regular"
+                android:text="@string/john_smith"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_9sdp" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txt_expiry"
+                android:layout_width="@dimen/_60sdp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/txt_patient"
+                android:fontFamily="@font/roboto_regular"
+                android:text="@string/expirydate"
+                android:textColor="@color/colorPrimary"
+                android:textSize="@dimen/_9sdp" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txt_expiry_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/txt_patient"
+                android:layout_toEndOf="@+id/txt_expiry"
+                android:fontFamily="@font/roboto_regular"
+                android:text="@string/_25_5_2019"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_9sdp" />
+
+        </RelativeLayout>
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_below="@+id/llItem"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:background="@color/lightgrey" />
+
+</RelativeLayout>

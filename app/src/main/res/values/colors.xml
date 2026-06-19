@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#0d8fe3</color>
+    <color name="colorPrimaryDark">#0d8fe3</color>
+    <color name="colorAccent">#979696</color>
+    <color name="white">#ffffff</color>
+    <color name="grey">#E9E3E3</color>
+    <color name="lightgrey">#979696</color>
+    <color name="green">#00A651</color>
+    <color name="yellow">#E4A723</color>
+    <color name="red">#ED1C24</color>
+    <color name="light_blue">#5FD2FF</color>
+    <color name="black">@android:color/black</color>
+    <color name="dark_blue">#0884e7</color>
+    <color name="orange">#FF5400</color>
+    <color name="sky">#069DFF</color>
+    <color name="box">#b9e0f2</color>
+    <color name="gray">#a8adb4</color>
+    <color name="button_end_color">#53AA2F</color>
+    <color name="button_strat_color">#44CB0C</color>
+    <color name="silver">#aaa</color>
+    <color name="gray_white">#f0f0f0</color>
+</resources>

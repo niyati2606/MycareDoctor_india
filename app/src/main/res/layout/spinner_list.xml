@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AppCompatTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/tvSpinnerSecItem"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/_5sdp"
+    android:paddingBottom="@dimen/_7sdp"
+    android:paddingStart="@dimen/_3sdp"
+    android:paddingTop="@dimen/_7sdp"
+    tools:text="Spinner Item"
+    android:singleLine="true"
+    android:maxLines="1"
+    android:fontFamily="@fonts/roboto_regular"
+    android:textColor="@color/black"
+    android:textSize="@dimen/_13sdp" />
+

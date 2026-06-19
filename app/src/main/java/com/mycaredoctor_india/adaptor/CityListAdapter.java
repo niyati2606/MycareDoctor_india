@@ -1,0 +1,71 @@
+package com.mycaredoctor_india.adaptor;
+
+
+import android.annotation.SuppressLint;
+import android.content.Context;
+import androidx.core.content.ContextCompat;
+import androidx.appcompat.widget.AppCompatTextView;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.BaseAdapter;
+
+import com.mycaredoctor_india.model.CityResponse.CityList;
+import com.mycaredoctor_india.R;
+
+import java.util.List;
+
+public class CityListAdapter extends BaseAdapter {
+
+    private Context context;
+    private List<CityList> cityList;
+
+    public CityListAdapter(Context context, List<CityList> cityList) {
+        this.context = context;
+        this.cityList = cityList;
+    }
+
+    @Override
+    public int getCount() {
+        return cityList.size() + 1 ;
+    }
+
+    @Override
+    public Object getItem(int position) {
+        return cityList.get(position);
+    }
+
+    @Override
+    public long getItemId(int position) {
+        return 0;
+    }
+
+    public View getView(int position, View convertView, ViewGroup parent) {
+        CityList list = null;
+   try {
+       if (position > 0) {
+           list = cityList.get(position - 1);
+       }
+
+   }catch (Exception e)
+   {}
+        @SuppressLint("ViewHolder")
+        View view = LayoutInflater.from(context).inflate(R.layout.spinner_list, parent, false);
+        AppCompatTextView tvCatName = view.findViewById(R.id.tvSpinnerSecItem);
+
+        if (position == 0) {
+         //   tvCatName.setText(cityList.get(position).getName());
+            tvCatName.setText(R.string.select_city);
+            tvCatName.setEnabled(false);
+            tvCatName.setClickable(false);
+            tvCatName.setFocusable(false);
+            tvCatName.setTextColor(ContextCompat.getColor(context, R.color.colorAccent));
+        } else {
+            if (list != null)
+                tvCatName.setText(list.getName());
+            tvCatName.setTextColor(ContextCompat.getColor(context, R.color.black));
+        }
+        return view;
+    }
+
+}

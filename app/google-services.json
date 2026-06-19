@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1034579093412",
+    "project_id": "mycare-india-52d4d",
+    "storage_bucket": "mycare-india-52d4d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1034579093412:android:e34b09608770965c5b8331",
+        "android_client_info": {
+          "package_name": "com.mycaredoctor_india"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1034579093412-l0jbgi982fuq5ejfma7v4ogitgsu0jo5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-C2eu2YzOkZKlaVrMrnm8_QZM8Lly4Ig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1034579093412-l0jbgi982fuq5ejfma7v4ogitgsu0jo5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

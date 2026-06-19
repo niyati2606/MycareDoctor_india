@@ -1,0 +1,803 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/gray_white"
+    android:orientation="vertical">
+
+    <include layout="@layout/common_layout" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/_7sdp">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="@dimen/_5sdp">
+
+                <LinearLayout
+                    android:padding="@dimen/_5sdp"
+                    android:layout_width="match_parent"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/monday_friday"
+                    android:textColor="@color/colorPrimary"
+                    android:fontFamily="@font/roboto_regular"
+                    android:textSize="@dimen/_15sdp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:background="@color/lightgrey"
+                    android:layout_marginTop="@dimen/_5sdp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:weightSum="3"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="0dp"
+                            android:layout_weight="0.6"
+                            android:text="@string/morning"
+                            android:fontFamily="@font/roboto_regular"
+                            android:gravity="center_vertical"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_height="match_parent"/>
+
+                        <RadioGroup
+                            android:id="@+id/rg_mon_fri_mor"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_weight="2.4"
+                            android:weightSum="2"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <androidx.appcompat.widget.AppCompatRadioButton
+                                android:id="@+id/rb_mon_fri_mor_open"
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_30sdp"
+                                android:layout_weight="1"
+                                android:layout_marginEnd="@dimen/_5sdp"
+                                android:background="@drawable/btn_round_corner_silver"
+                                android:paddingStart="@dimen/_5sdp"
+                                android:checked="true"
+                                android:fontFamily="@font/roboto_regular"
+                                android:text="@string/open"
+                                android:textSize="@dimen/_13sdp" />
+
+                            <androidx.appcompat.widget.AppCompatRadioButton
+                                android:id="@+id/rb_mon_fri_mor_close"
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_30sdp"
+                                android:layout_weight="1"
+                                android:layout_marginStart="@dimen/_5sdp"
+                                android:background="@drawable/btn_round_corner_silver"
+                                android:paddingStart="@dimen/_5sdp"
+                                android:fontFamily="@font/roboto_regular"
+                                android:text="@string/close"
+                                android:textSize="@dimen/_13sdp" />
+                        </RadioGroup>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/lin_mon_fri_mor_time"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:weightSum="2"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:background="@drawable/border_blue"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_7sdp"
+                            android:gravity="center_vertical"
+                            android:layout_marginEnd="@dimen/_5sdp"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tv_mon_fri_mor_start"
+                                android:layout_width="match_parent"
+                                android:textSize="@dimen/_14sdp"
+                                android:textColor="@color/black"
+                                android:fontFamily="@font/roboto_regular"
+                                android:hint="@string/start_time"
+                                android:layout_centerVertical="true"
+                                android:drawablePadding="@dimen/_5sdp"
+                                android:drawableStart="@drawable/ic_time_blue"
+                                android:layout_height="match_parent"/>
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:background="@drawable/border_blue"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_7sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:gravity="center_vertical"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tv_mon_fri_mor_end"
+                                android:layout_width="match_parent"
+                                android:hint="@string/end_time"
+                                android:textSize="@dimen/_14sdp"
+                                android:textColor="@color/black"
+                                android:fontFamily="@font/roboto_regular"
+                                android:layout_centerVertical="true"
+                                android:drawablePadding="@dimen/_5sdp"
+                                android:drawableStart="@drawable/ic_time_blue"
+                                android:layout_height="match_parent"/>
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="0.5dp"
+                        android:background="@color/lightgrey"
+                        android:layout_marginTop="@dimen/_5sdp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:weightSum="3"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="0dp"
+                            android:layout_weight="0.6"
+                            android:text="@string/evening"
+                            android:fontFamily="@font/roboto_regular"
+                            android:gravity="center_vertical"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_height="match_parent"/>
+
+                        <RadioGroup
+                            android:id="@+id/rg_mon_fri_eve"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_weight="2.4"
+                            android:weightSum="2"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <androidx.appcompat.widget.AppCompatRadioButton
+                                android:id="@+id/rb_mon_fri_eve_open"
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_30sdp"
+                                android:layout_weight="1"
+                                android:layout_marginEnd="@dimen/_5sdp"
+                                android:background="@drawable/btn_round_corner_silver"
+                                android:paddingStart="@dimen/_5sdp"
+                                android:checked="true"
+                                android:fontFamily="@font/roboto_regular"
+                                android:text="@string/open"
+                                android:textSize="@dimen/_13sdp" />
+
+                            <androidx.appcompat.widget.AppCompatRadioButton
+                                android:id="@+id/rb_mon_fri_eve_close"
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_30sdp"
+                                android:layout_weight="1"
+                                android:layout_marginStart="@dimen/_5sdp"
+                                android:background="@drawable/btn_round_corner_silver"
+                                android:paddingStart="@dimen/_5sdp"
+                                android:fontFamily="@font/roboto_regular"
+                                android:text="@string/close"
+                                android:textSize="@dimen/_13sdp" />
+                        </RadioGroup>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/lin_mon_fri_eve_time"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:weightSum="2"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:background="@drawable/border_blue"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_7sdp"
+                            android:gravity="center_vertical"
+                            android:layout_marginEnd="@dimen/_5sdp"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tv_mon_fri_eve_start"
+                                android:layout_width="match_parent"
+                                android:textSize="@dimen/_14sdp"
+                                android:textColor="@color/black"
+                                android:fontFamily="@font/roboto_regular"
+                                android:hint="@string/start_time"
+                                android:layout_centerVertical="true"
+                                android:drawablePadding="@dimen/_5sdp"
+                                android:drawableStart="@drawable/ic_time_blue"
+                                android:layout_height="match_parent"/>
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:background="@drawable/border_blue"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_7sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:gravity="center_vertical"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tv_mon_fri_eve_end"
+                                android:layout_width="match_parent"
+                                android:hint="@string/end_time"
+                                android:textSize="@dimen/_14sdp"
+                                android:textColor="@color/black"
+                                android:fontFamily="@font/roboto_regular"
+                                android:layout_centerVertical="true"
+                                android:drawablePadding="@dimen/_5sdp"
+                                android:drawableStart="@drawable/ic_time_blue"
+                                android:layout_height="match_parent"/>
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                app:cardCornerRadius="@dimen/_5sdp">
+
+                <LinearLayout
+                    android:padding="@dimen/_5sdp"
+                    android:layout_width="match_parent"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/saturday"
+                        android:fontFamily="@font/roboto_regular"
+                        android:textColor="@color/colorPrimary"
+                        android:textSize="@dimen/_15sdp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="0.5dp"
+                        android:background="@color/lightgrey"
+                        android:layout_marginTop="@dimen/_5sdp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:weightSum="3"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="0dp"
+                            android:layout_weight="0.6"
+                            android:text="@string/morning"
+                            android:gravity="center_vertical"
+                            android:fontFamily="@font/roboto_regular"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_height="match_parent"/>
+
+                        <RadioGroup
+                            android:id="@+id/rg_sat_mor"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_weight="2.4"
+                            android:weightSum="2"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <androidx.appcompat.widget.AppCompatRadioButton
+                                android:id="@+id/rb_sat_mor_open"
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_30sdp"
+                                android:layout_weight="1"
+                                android:layout_marginEnd="@dimen/_5sdp"
+                                android:background="@drawable/btn_round_corner_silver"
+                                android:paddingStart="@dimen/_5sdp"
+                                android:checked="true"
+                                android:text="@string/open"
+                                android:fontFamily="@font/roboto_regular"
+                                android:textSize="@dimen/_13sdp" />
+
+                            <androidx.appcompat.widget.AppCompatRadioButton
+                                android:id="@+id/rb_sat_mor_close"
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_30sdp"
+                                android:layout_weight="1"
+                                android:layout_marginStart="@dimen/_5sdp"
+                                android:background="@drawable/btn_round_corner_silver"
+                                android:paddingStart="@dimen/_5sdp"
+                                android:fontFamily="@font/roboto_regular"
+                                android:text="@string/close"
+                                android:textSize="@dimen/_13sdp" />
+                        </RadioGroup>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/lin_sat_mor_time"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:weightSum="2"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:background="@drawable/border_blue"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_7sdp"
+                            android:gravity="center_vertical"
+                            android:layout_marginEnd="@dimen/_5sdp"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tv_sat_mor_start"
+                                android:layout_width="match_parent"
+                                android:textSize="@dimen/_14sdp"
+                                android:textColor="@color/black"
+                                android:hint="@string/start_time"
+                                android:fontFamily="@font/roboto_regular"
+                                android:layout_centerVertical="true"
+                                android:drawablePadding="@dimen/_5sdp"
+                                android:drawableStart="@drawable/ic_time_blue"
+                                android:layout_height="match_parent"/>
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:background="@drawable/border_blue"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_7sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:gravity="center_vertical"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tv_sat_mor_end"
+                                android:layout_width="match_parent"
+                                android:hint="@string/end_time"
+                                android:textSize="@dimen/_14sdp"
+                                android:textColor="@color/black"
+                                android:fontFamily="@font/roboto_regular"
+                                android:layout_centerVertical="true"
+                                android:drawablePadding="@dimen/_5sdp"
+                                android:drawableStart="@drawable/ic_time_blue"
+                                android:layout_height="match_parent"/>
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="0.5dp"
+                        android:background="@color/lightgrey"
+                        android:layout_marginTop="@dimen/_5sdp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:weightSum="3"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="0dp"
+                            android:layout_weight="0.6"
+                            android:text="@string/evening"
+                            android:gravity="center_vertical"
+                            android:fontFamily="@font/roboto_regular"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_height="match_parent"/>
+
+                        <RadioGroup
+                            android:id="@+id/rg_sat_eve"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_weight="2.4"
+                            android:weightSum="2"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <androidx.appcompat.widget.AppCompatRadioButton
+                                android:id="@+id/rb_sat_eve_open"
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_30sdp"
+                                android:layout_weight="1"
+                                android:layout_marginEnd="@dimen/_5sdp"
+                                android:background="@drawable/btn_round_corner_silver"
+                                android:paddingStart="@dimen/_5sdp"
+                                android:checked="true"
+                                android:text="@string/open"
+                                android:fontFamily="@font/roboto_regular"
+                                android:textSize="@dimen/_13sdp" />
+
+                            <androidx.appcompat.widget.AppCompatRadioButton
+                                android:id="@+id/rb_sat_eve_close"
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_30sdp"
+                                android:layout_weight="1"
+                                android:layout_marginStart="@dimen/_5sdp"
+                                android:background="@drawable/btn_round_corner_silver"
+                                android:paddingStart="@dimen/_5sdp"
+                                android:fontFamily="@font/roboto_regular"
+                                android:text="@string/close"
+                                android:textSize="@dimen/_13sdp" />
+                        </RadioGroup>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/lin_sat_eve_time"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:weightSum="2"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:background="@drawable/border_blue"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_7sdp"
+                            android:gravity="center_vertical"
+                            android:layout_marginEnd="@dimen/_5sdp"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tv_sat_eve_start"
+                                android:layout_width="match_parent"
+                                android:textSize="@dimen/_14sdp"
+                                android:textColor="@color/black"
+                                android:hint="@string/start_time"
+                                android:fontFamily="@font/roboto_regular"
+                                android:layout_centerVertical="true"
+                                android:drawablePadding="@dimen/_5sdp"
+                                android:drawableStart="@drawable/ic_time_blue"
+                                android:layout_height="match_parent"/>
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:background="@drawable/border_blue"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_7sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:gravity="center_vertical"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tv_sat_eve_end"
+                                android:layout_width="match_parent"
+                                android:hint="@string/end_time"
+                                android:textSize="@dimen/_14sdp"
+                                android:textColor="@color/black"
+                                android:fontFamily="@font/roboto_regular"
+                                android:layout_centerVertical="true"
+                                android:drawablePadding="@dimen/_5sdp"
+                                android:drawableStart="@drawable/ic_time_blue"
+                                android:layout_height="match_parent"/>
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                app:cardCornerRadius="@dimen/_5sdp">
+
+                <LinearLayout
+                    android:padding="@dimen/_5sdp"
+                    android:layout_width="match_parent"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/sunday"
+                        android:fontFamily="@font/roboto_regular"
+                        android:textColor="@color/colorPrimary"
+                        android:textSize="@dimen/_15sdp" />
+
+                    <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:background="@color/lightgrey"
+                    android:layout_marginTop="@dimen/_5sdp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:weightSum="3"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="0dp"
+                            android:layout_weight="0.6"
+                            android:text="@string/morning"
+                            android:gravity="center_vertical"
+                            android:fontFamily="@font/roboto_regular"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_height="match_parent"/>
+
+                        <RadioGroup
+                            android:id="@+id/rg_sun_mor"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_weight="2.4"
+                            android:weightSum="2"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <androidx.appcompat.widget.AppCompatRadioButton
+                                android:id="@+id/rb_sun_mor_open"
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_30sdp"
+                                android:layout_weight="1"
+                                android:layout_marginEnd="@dimen/_5sdp"
+                                android:background="@drawable/btn_round_corner_silver"
+                                android:paddingStart="@dimen/_5sdp"
+                                android:checked="true"
+                                android:text="@string/open"
+                                android:fontFamily="@font/roboto_regular"
+                                android:textSize="@dimen/_13sdp" />
+
+                            <androidx.appcompat.widget.AppCompatRadioButton
+                                android:id="@+id/rb_sun_mor_close"
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_30sdp"
+                                android:layout_weight="1"
+                                android:layout_marginStart="@dimen/_5sdp"
+                                android:background="@drawable/btn_round_corner_silver"
+                                android:paddingStart="@dimen/_5sdp"
+                                android:text="@string/close"
+                                android:fontFamily="@font/roboto_regular"
+                                android:textSize="@dimen/_13sdp" />
+                        </RadioGroup>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/lin_sun_mor_time"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:weightSum="2"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:background="@drawable/border_blue"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_7sdp"
+                            android:gravity="center_vertical"
+                            android:layout_marginEnd="@dimen/_5sdp"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tv_sun_mor_start"
+                                android:layout_width="match_parent"
+                                android:textSize="@dimen/_14sdp"
+                                android:fontFamily="@font/roboto_regular"
+                                android:textColor="@color/black"
+                                android:hint="@string/start_time"
+                                android:layout_centerVertical="true"
+                                android:drawablePadding="@dimen/_5sdp"
+                                android:drawableStart="@drawable/ic_time_blue"
+                                android:layout_height="match_parent"/>
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:background="@drawable/border_blue"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_7sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:gravity="center_vertical"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tv_sun_mor_end"
+                                android:layout_width="match_parent"
+                                android:hint="@string/end_time"
+                                android:textSize="@dimen/_14sdp"
+                                android:textColor="@color/black"
+                                android:fontFamily="@font/roboto_regular"
+                                android:layout_centerVertical="true"
+                                android:drawablePadding="@dimen/_5sdp"
+                                android:drawableStart="@drawable/ic_time_blue"
+                                android:layout_height="match_parent"/>
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="0.5dp"
+                        android:background="@color/lightgrey"
+                        android:layout_marginTop="@dimen/_5sdp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:weightSum="3"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="0dp"
+                            android:layout_weight="0.6"
+                            android:text="@string/evening"
+                            android:gravity="center_vertical"
+                            android:fontFamily="@font/roboto_regular"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_height="match_parent"/>
+
+                        <RadioGroup
+                            android:id="@+id/rg_sun_eve"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_weight="2.4"
+                            android:weightSum="2"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <androidx.appcompat.widget.AppCompatRadioButton
+                                android:id="@+id/rb_sun_eve_open"
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_30sdp"
+                                android:layout_weight="1"
+                                android:layout_marginEnd="@dimen/_5sdp"
+                                android:background="@drawable/btn_round_corner_silver"
+                                android:paddingStart="@dimen/_5sdp"
+                                android:checked="true"
+                                android:text="@string/open"
+                                android:fontFamily="@font/roboto_regular"
+                                android:textSize="@dimen/_13sdp" />
+
+                            <androidx.appcompat.widget.AppCompatRadioButton
+                                android:id="@+id/rb_sun_eve_close"
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_30sdp"
+                                android:layout_weight="1"
+                                android:layout_marginStart="@dimen/_5sdp"
+                                android:background="@drawable/btn_round_corner_silver"
+                                android:paddingStart="@dimen/_5sdp"
+                                android:text="@string/close"
+                                android:fontFamily="@font/roboto_regular"
+                                android:textSize="@dimen/_13sdp" />
+                        </RadioGroup>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/lin_sun_eve_time"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:weightSum="2"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:background="@drawable/border_blue"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_7sdp"
+                            android:gravity="center_vertical"
+                            android:layout_marginEnd="@dimen/_5sdp"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tv_sun_eve_start"
+                                android:layout_width="match_parent"
+                                android:textSize="@dimen/_14sdp"
+                                android:fontFamily="@font/roboto_regular"
+                                android:textColor="@color/black"
+                                android:hint="@string/start_time"
+                                android:layout_centerVertical="true"
+                                android:drawablePadding="@dimen/_5sdp"
+                                android:drawableStart="@drawable/ic_time_blue"
+                                android:layout_height="match_parent"/>
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:background="@drawable/border_blue"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_7sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:gravity="center_vertical"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tv_sun_eve_end"
+                                android:layout_width="match_parent"
+                                android:hint="@string/end_time"
+                                android:textSize="@dimen/_14sdp"
+                                android:textColor="@color/black"
+                                android:fontFamily="@font/roboto_regular"
+                                android:layout_centerVertical="true"
+                                android:drawablePadding="@dimen/_5sdp"
+                                android:drawableStart="@drawable/ic_time_blue"
+                                android:layout_height="match_parent"/>
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_submit"
+        android:layout_width="@dimen/_120sdp"
+        android:layout_height="@dimen/_30sdp"
+        android:layout_gravity="center"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:background="@drawable/button_border"
+        android:text="@string/submit"
+        android:textColor="@color/white" />
+
+</LinearLayout>

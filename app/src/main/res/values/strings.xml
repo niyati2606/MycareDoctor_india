@@ -1,0 +1,559 @@
+<resources>
+
+    <!--facebook App id-->
+    <string name="facebook_app_id">182649219284858</string>
+    <string name="default_notification_channel_id">chenal</string>
+    <string name="app_name">My Care Doctor</string>
+    <string name="str_please_wait">Please Wait…</string>
+    <string name="register">Register</string>
+    <string name="name">Name</string>
+    <string name="mobile">Mobile</string>
+    <string name="expertise">Expertise</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="confirm_password">Confirm New Password</string>
+    <string name="hospital">Hospital</string>
+    <string name="individual">Individual</string>
+    <string name="forgotpassword">FORGOT PASSWORD</string>
+    <string name="forgot_text">Enter your registered\n Email or Mobile Number to receive\n password reset instruction.</string>
+    <string name="login">Login</string>
+    <string name="resetpassword">Change Password</string>
+    <string name="reset_text">"Enter new password and confirm password to change your password.</string>
+    <string name="newPassword">Enter New Password</string>
+    <string name="currentPassword">Enter Current Password</string>
+    <string name="title_activity_login">Sign in</string>
+    <string name="search_Patient">Search Patient</string>
+    <string name="continue_">Continue</string>
+    <string name="verify_otp">Please enter the verification code sent to\n your given mobile number</string>
+    <string name="strLogin">Log In</string>
+    <string name="already_have_an_account">Already have an account?</string>
+    <string name="i_agree_with">I agree with</string>
+    <string name="and">and</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <!-- Strings related to login -->
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password (optional)</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="error_invalid_email">This email address is invalid</string>
+    <string name="error_invalid_password">This password is too short</string>
+    <string name="error_incorrect_password">This password is incorrect</string>
+    <string name="error_field_required">This field is required</string>
+    <string name="permission_rationale">"Contacts permissions are needed for providing email
+        completions."
+    </string>
+    <string name="remember">Remember Me</string>
+    <string name="account">Don\'t have an account?</string>
+    <string name="loginvia">Login Via</string>
+    <string name="emailormobile">Email/Mobile Number</string>
+    <string name="verify">VERIFY YOUR NUMBER</string>
+    <string name="resend_OTP">Resend OTP</string>
+    <string name="mail">Email/Mobile Number</string>
+    <string name="mobilenumber">Mobile Number</string>
+    <string name="emailId">Email</string>
+    <string name="allprescription">My Prescriptions</string>
+    <string name="patient_document">My Patient\'s Document</string>
+    <string name="prescribed_draft">My Prescription Drafts</string>
+    <string name="my_note">My Notes\n</string>
+    <string name="myhospital">My Hospital</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="mypatient">My Patients</string>
+    <string name="please_enter_current_password">Please enter current password</string>
+    <string name="please_enter_new_password">Please enter new password</string>
+    <string name="password_not_match">New Password and Confirm New password does not match.</string>
+
+    <string name="no_internet">No Internet connection</string>
+    <string name="something_went_wrong">Application is not working properly as per expected,please close it and again restart it</string>
+    <string name="connection_timeout">Connection timeout</string>
+    <string name="network_error">Network error</string>
+    <string name="authentiation_error">Authentication error</string>
+    <string name="please_check_your_network">Could not connect to the internet. Please check your network.</string>
+    <string name="try_again">Try again</string>
+
+    <string name="please_enter_otp">Please enter OTP</string>
+    <string name="forgot_Password">Forgot Password?</string>
+    <string name="select">Select</string>
+    <string name="language">Language</string>
+    <string name="back_to">Back to</string>
+
+
+    <!--new password-->
+    <string name="new_password">Enter New Password</string>
+    <string name="newPassword_text">Enter new password and confirm password to set your password.</string>
+    <string name="enter_new_password">Enter New Password</string>
+    <string name="enter_confirm_new_password">Confirm New Password</string>
+    <string name="please_enter_new_pass">Please enter new password</string>
+    <string name="please_enter_confirm_new_pass">Please enter confirm new password</string>
+
+
+    <!--register -->
+    <string name="country">Country</string>
+    <string name="state">State</string>
+    <string name="city">City</string>
+
+    <!--Select Pharmacy-->
+    <string name="select_Pharmacy">Select Pharmacy</string>
+    <string name="search_Pharmacy">Search Pharmacy</string>
+    <string name="submit">Submit</string>
+
+    <!-- Prescriptions -->
+    <string name="prescriptions">Prescriptions</string>
+    <string name="search_prescriptions">Search Prescriptions</string>
+    <string name="patient">Patient</string>
+    <string name="expiry_date">Expiry Date</string>
+    <string name="expirydate">Expiry Date :</string>
+
+    <string name="not_redeem">Not Redeem</string>
+    <string name="redeem">Redeem</string>
+    <string name="expired">Expired</string>
+
+    <!--Prescription Details-->
+    <string name="prescription_Details">Prescription Details</string>
+    <string name="drug_Name">Drug Name:</string>
+    <string name="assign_Name">Assign Name</string>
+    <string name="dosage">Dosage</string>
+    <string name="instruction">Instruction</string>
+    <string name="notes">Notes</string>
+    <string name="prescribed_By">Prescribed By</string>
+    <string name="namE">Name:</string>
+    <string name="speciality">Speciality</string>
+    <string name="contact">Contact</string>
+    <string name="pharmacy_information">Pharmacy Information</string>
+    <string name="savedraft">SAVE AS DRAFT</string>
+
+    <!--Select Patient-->
+    <string name="select_Patient">Select Patient</string>
+    <!--Patient Document Details-->
+    <string name="write_a_note">Submit</string>
+    <string name="medical_History">Medical History</string>
+    <string name="doctors_Notes">Doctor\'s Notes</string>
+    <string name="my_Medical_Data">My Medical Data</string>
+
+    <!--create note-->
+    <string name="writeNote">Write Note</string>
+    <string name="writeANote">Write a Note...</string>
+    <string name="cancel">Cancel</string>
+    <string name="please_enter_note">Please enter note</string>
+    <string name="cancelled">Cancelled</string>
+    <string name="completed">Completed </string>
+    <!--Select Doctor-->
+    <string name="select_Doctor">Select Doctor</string>
+
+    <!--Document-->
+    <string name="attachment">Attachment</string>
+
+    <!--Patient Note-->
+    <string name="edit_Note">Edit Note</string>
+
+    <!--tocken-->
+    <string name="my_Care_ID">My Care ID</string>
+    <string name="my_CareID"> MyCare ID</string>
+    <string name="ok">Ok</string>
+    <string name="pending">Pending</string>
+
+    <!--drawer Content-->
+    <string name="home">Home</string>
+    <string name="all_Prescription">All Prescription</string>
+    <string name="patients">Patients</string>
+    <string name="my_Hospital">My Hospital</string>
+    <string name="my_Profile">My Profile</string>
+    <string name="chat">Chats</string>
+    <string name="my_schedule">My Schedule</string>
+    <string name="change_Password">Change Password</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="about_us">About Us</string>
+    <string name="terms_Conditions">Terms &amp; Conditions</string>
+    <string name="logout">Logout</string>
+
+    <!--Profile-->
+    <string name="profile">My Profile</string>
+    <string name="my_patients">My Patients</string>
+    <string name="write_prescription">Write Prescription</string>
+    <string name="my_patients_documents">My Patient\'s Documents</string>
+    <string name="documents">Documents</string>
+    <string name="edit_Profile">Edit Profile</string>
+    <string name="add_Schedule_for_appointment">Add Schedule for appointment</string>
+    <string name="contact_Us">Contact Us</string>
+    <string name="about_Us">About Us</string>
+    <string name="change_language">Change Language</string>
+    <string name="clinic_name">Clinic Name</string>
+    <string name="select_country">Select Country</string>
+    <string name="select_state">Select State</string>
+    <string name="select_city">Select City</string>
+
+    <!--Write Prescription-->
+    <string name="drugName">Drug Name</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="drug_dosage">Drug Dosage</string>
+    <string name="drug_instructions">Drug Instructions</string>
+    <string name="physician_notes">Physician Notes</string>
+    <string name="select_patient">SELECT PATIENT</string>
+
+    <!--Edit Profile-->
+    <string name="firstName">First Name</string>
+    <string name="lastName">Last Name</string>
+    <string name="address">Address</string>
+    <string name="enter_your_Address">Enter your Address</string>
+    <string name="start_time">Start Time</string>
+    <string name="end_time">End Time</string>
+    <string name="morning_start_time">Morning Start Time</string>
+    <string name="morning_end_time">Morning End Time</string>
+    <string name="evening_start_time">Evening Start Time</string>
+    <string name="evening_end_time">Evening End Time</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="choose_library">Choose from Library</string>
+    <string name="add_photo">Add Photo</string>
+    <string name="copied_text">Copied Text</string>
+    <string name="please_enter_clinicName">Please enter clinic name</string>
+    <string name="select_morning_start_time">Select morning start time</string>
+    <string name="select_evening_start_time">Select evening start time</string>
+    <string name="select_evening_end_time">Select evening end time</string>
+    <string name="select_morning_end_time">Select morning end time</string>
+    <string name="less_morning_end_time">Morning end time must not be less than morning start time</string>
+    <string name="less_evening_end_time">Evening end time must not be less than evening start time</string>
+    <string name="please_select_hospital">Please select hospital.</string>
+
+    <!---->
+    <string name="prescripted_Drafts">Prescripted Drafts</string>
+    <string name="start_Date">Start Date :</string>
+    <string name="end_Date">End Date :</string>
+    <string name="drug_Dosage">Drug Dosage:</string>
+    <string name="drug_Instructions">Drug Instructions:</string>
+    <string name="please_enter_drug_name">Please enter drug name</string>
+    <string name="please_enter_start_Date">Please select start date</string>
+    <string name="please_enter_end_Date">Please select end date</string>
+    <string name="please_enter_drug_Dosage">Please enter drug dosage</string>
+    <string name="please_enter_drug_Instructions">Please enter drug instructions</string>
+    <string name="please_enter_physician_notes">Please enter physician notes</string>
+
+    <!--ic_hospital.png-->
+    <string name="search_hospital">Search Hospital</string>
+    <string name="approve_appointement">APPROVE APPOINTMENT</string>
+    <string name="make_an_appointment">Appointment</string>
+    <string name="please_select_patient">Please select patient</string>
+    <string name="please_select_pharmacy">Please select pharmacy</string>
+    <string name="select_Hospital">Select Hospital</string>
+
+    <!--Select Language-->
+    <string name="search_language">Search Language</string>
+    <string name="select_language">Select Language</string>
+
+    <!--Wallet-->
+    <string name="your_Wallet_balance">Your Wallet balance.</string>
+    <string name="my_Wallet_balance">My Wallet Balance</string>
+    <string name="my_Wallet">My Wallet</string>
+    <string name="add_Cash_To_Wallet">Add Cash To Wallet</string>
+    <string name="recent_Payments">Recent Payments</string>
+    <string name="transfer_to_Bank">Every 7 days we will transfer your fund to your bank account.</string>
+
+    <!--terms-->
+    <string name="terms">Terms</string>
+
+    <string name="search_Appointments">Search Appointment</string>
+    <string name="appointments"> My Schedule</string>
+    <string name="approve">Approve</string>
+
+    <!--notification-->
+    <string name="notifications">Notifications</string>
+    <string name="please_enter_email_and_phone">Please enter email or mobile number or mycare id</string>
+    <string name="please_enter_email">Please enter Email/Mobile Number</string>
+    <string name="please_enter_valid_email">Please enter valid email</string>
+    <string name="please_enter_valid_mobile">Please enter 10 digit mobile number</string>
+    <string name="please_enter_password">Please enter password</string>
+    <string name="password_max">Password should be minimum 8 character long</string>
+    <string name="please_enter_confirm_password">Please enter confirm password</string>
+    <string name="password_not_Same">Password and confirm password does not match</string>
+    <string name="please_agree_terms">Please agree with terms and privacy policy</string>
+
+    <string name="please_enter_name">Please enter your name</string>
+    <string name="please_enter_expertise">Please select speciality</string>
+    <string name="please_enter_country">Please select your country</string>
+    <string name="please_enter_state">Please select your state</string>
+    <string name="please_enter_city">Please select your city</string>
+    <string name="please_enter_mobile">Please enter mobile number</string>
+    <string name="please_enter_mobile_max">Please enter 10 digit mobile number.</string>
+    <string name="please_enter_address">Please enter your address</string>
+
+    <string name="confirmed">Confirmed</string>
+    <string name="EnterDateAndTime">Enter date and time</string>
+    <string name="Confirm_Password">Confirm Password</string>
+    <string name="send_otp_validation">You’ve reached the maximum login attempts. Wait for 30 Seconds and try again after that to login. Thank You</string>
+    <string name="enter_Appointment_Fess">Enter appointment fees</string>
+    <string name="please_enter_Appointment_Fess">Please enter appointment fees</string>
+
+    <!--Transfer Money-->
+    <string name="bank">Bank</string>
+    <string name="account_Number">Account Number</string>
+    <string name="account_holder_name">Account Holder Name</string>
+    <string name="amount">Amount</string>
+    <string name="ifsc_code">IFSC Code</string>
+    <string name="transfer">Transfer</string>
+    <string name="transfer_to_Bank_Account">Transfer to Bank Account</string>
+    <string name="please_enter_bank_name">Please enter bank name</string>
+    <string name="please_enter_account_number">Please enter account number</string>
+    <string name="please_enter_account_holder_name">Please enter account holder name</string>
+    <string name="please_enter_amount">Please enter amount</string>
+    <string name="please_enter_IFSC_code">Please enter IFSC code</string>
+
+    <!--Chat List-->
+    <string name="chats">Chats</string>
+    <string name="type_message">Type a message</string>
+    <string name="are_you_sure_want_logout">Are you sure want to logout ?</string>
+    <string name="yes">YES</string>
+    <string name="no">NO</string>
+
+    <string name="data_Not_Found">No Record Found</string>
+    <string name="records">Records</string>
+
+    <string name="rationale_call">This app needs access to permission.</string>
+
+    <string name="please_back">Please back again to exit</string>
+    <string name="enter_valid_pass_later">"Password should contain 1 uppercase, 1 lowercase, 1 special character, 1 numeric character and should be minimum 8 character long.</string>
+    <string name="email_mycareid">Email/Mobile Number/My Care Id</string>
+    <string name="action">Action</string>
+    <!--video call-->
+    <string name="turn_speaker_on">Speaker ON</string>
+    <string name="codec_title">Set your preferred audio and video codec. Not all codecs are supported with Group rooms. The media server will fallback to OPUS or VP8 if a preferred codec is not supported.</string>
+    <string name="pref_title_audio_codec">Audio Codec</string>
+    <string name="pref_title_video_codec">Video Codec</string>
+    <string name="sender_bandwidth_constraints">Set sender bandwidth constraints. Zero represents the WebRTC default value which varies by codec.</string>
+    <string name="max_audio_bitrate">Max Audio Bitrate (bits per second)</string>
+    <string name="max_video_bitrate">Max Video Bitrate (bits per second)</string>
+    <string name="vp8_simulcast">VP8 Simulcast</string>
+    <string name="permissions_needed">Camera and Microphone permissions needed. Please allow in App Settings for additional functionality.</string>
+    <string name="error_retrieving_access_token">Error retrieving token</string>
+    <string name="room_status">status</string>
+    <string name="title_activity_settings">Settings</string>
+    <string name="settings">setting</string>
+    <string name="equaltime">Please enter valid time</string>
+    <string name="accept">Accept</string>
+    <string name="reject">Reject</string>
+    <string name="moarning">Moarning</string>
+    <string name="evening">Evening</string>
+    <string name="morning">Morning</string>
+    <string name="consultant_fee">Consultant Fees</string>
+    <string name="experinse">Experience</string>
+    <string name="select_expertise">Select Speciality</string>
+    <string name="degree">Degree</string>
+    <string name="please_enter_degree">Please enter your degree</string>
+    <string name="reportfee">Report Fees</string>
+    <string name="videofee">Video Fees</string>
+    <string name="please_select_image">Please upload image</string>
+    <string name="txtWriteMailDialogTitle">dialog title</string>
+    <string name="monday_friday">Monday - Friday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="eveningtime">Evening</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+    <string name="sunday">Sunday</string>
+    <string name="weekschdule">Weekly Schedule</string>
+    <string name="close">Close</string>
+    <string name="open">Open</string>
+    <string name="please_enter_date_time">Please enter date and time</string>
+    <string name="please_enter_description">Please enter description</string>
+    <string name="please_enter_consultant_fee">Please enter consultant fee</string>
+    <string name="mon_equaltime">Morning Mon-Fri time should not be equal</string>
+    <string name="sum_morning">Sunday morning start and end  time should not equal</string>
+    <string name="sat_eve">Saturday evening start and end time should not be equal</string>
+    <string name="sat_morn">Saturday morning start and end time should not be equal</string>
+    <string name="mon_eve">Monday evening start and end time should not be equal</string>
+    <string name="sun_eve">Sunday evening start and end time should not be equal</string>
+    <string name="end_morn_mon">Monday morning end time should not be less the start time</string>
+    <string name="end_eve_mon">Monday evening end time should not be less then start time</string>
+    <string name="end_mor_sat">Saturday morning end time should not be less then start time</string>
+    <string name="end_eve_sat">Saturday evening end time should not be less then start time</string>
+    <string name="end_morn_sun">Sunday morning end time should not be less then start time</string>
+    <string name="end_eve_sun">Sunday evening end time should not be less then start time</string>
+    <string name="unauthorize_attempt">Unauthorised Attempt</string>
+    <string name="incoming_call">Incoming Call</string>
+    <string name="cancel_appointment">Are you sure want to cancel an appointment ?</string>
+    <string name="pleaee_enter_roomname">Please enter room name</string>
+    <string name="please_enter_email_id">Please enter email</string>
+    <string name="addnote">Please enter note</string>
+    <string name="new_password_confirm_password">New password and confirm new password does not match </string>
+    <string name="video_name">Video call</string>
+    <string name="Total_attendedvideos">Total Video call</string>
+    <string name="videocalls">Video calls</string>
+    <string name="rejected">rejected</string>
+    <string name="prescription_text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry\'s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</string>
+    <string name="contact_detail">Contact Detail</string>
+    <string name="phone">Phone</string>
+    <string name="call_now">Call Now</string>
+    <string name="_150">/150</string>
+    <string name="_0">0</string>
+    <string name="disease">Disease</string>
+    <string name="_0_records">0 Records</string>
+    <string name="group_call">Group Call</string>
+    <string name="one_to_one">one to one</string>
+    <string name="sed_ut_perspiciatis_unde_omnis_iste_natus_error_sed_ut_perspiciatis_unde_omnis_iste_natus_error_sed_ut_perspiciatis_unde_omnis_iste_natus_error_sed_ut_perspiciatis_unde_omnis_iste_natus_error">sed ut perspiciatis unde omnis iste natus error sed ut perspiciatis unde omnis iste natus error sed ut perspiciatis unde omnis iste natus error sed ut perspiciatis unde omnis iste natus error.</string>
+    <string name="upload_pic">Upload pic</string>
+    <string name="hey_have_you">hey!!!!! have you ??</string>
+    <string name="_12_05_pm">12:05 PM</string>
+    <string name="today">Today</string>
+    <string name="hey_have_you_checked">hey!!!!! have you checked??</string>
+    <string name="_20190425745_pdf">20190425745.pdf</string>
+    <string name="_18_dec_2018">18/dec/2018</string>
+    <string name="_11_15_pm">11:15 PM</string>
+    <string name="dr_julia_barton_s_notes">Dr.Julia Barton\'s Notes</string>
+    <string name="sed_ut_perspiciatis_unde_omnis_iste_natus_error_error_sed_ut_perspiciatis_unde_omnis_iste_natus_error_sed_ut_perspiciatis_unde_omnis_iste_natus_error_sed_ut_perspiciatis_unde_omnis_iste_natus_error">sed ut perspiciatis unde omnis iste natus error error sed ut perspiciatis unde omnis iste natus error sed ut perspiciatis unde omnis iste natus error sed ut perspiciatis unde omnis iste natus error.</string>
+    <string name="added">Added</string>
+    <string name="_30_apr_2019_12_48_am">30 Apr 2019 12:48 AM</string>
+    <string name="paracetamol">Paracetamol</string>
+    <string name="john_smith">John Smith</string>
+    <string name="_25_5_2019">25/5/2019</string>
+    <string name="number">Number</string>
+    <string name="_10_30_am">10:30 am</string>
+    <string name="confirm">Confirmed</string>
+    <string name="dr_leonel">Dr.Leonel</string>
+    <string name="physician">Physician</string>
+    <string name="_91_123456789">+91 123456789</string>
+    <string name="ekta_medicals">Ekta Medicals</string>
+    <string name="shop_10_lokhandwala_complex_boriwali_west_400066_mumbai_maharastra">Shop-10, Lokhandwala Complex, Boriwali West, 400066, Mumbai, Maharastra</string>
+    <string name="_25_5_2016">25/5/2016</string>
+    <string name="owner">Owner</string>
+    <string name="old_and_new_password_does_not_match">old password and new password not be same</string>
+    <string name="mycareid">MyCareID</string>
+    <string name="please_my_Care_id">Please enter MyCareID</string>
+    <string name="wallet_balance">Wallet Balance</string>
+    <string name="bank_details">Bank Details</string>
+    <string name="bankname">Bank Name</string>
+    <string name="branch">Branch Name</string>
+    <string name="account_active">It is our pleasure to welcome you on our healthcare platform. Thanks for the complete signup process. One of our representatives will contact you in the next 24 business hours and make your account active.</string>
+    <string name="please_enter_report_fee">Please enter report fee</string>
+    <string name="doctor_login">Doctor Login</string>
+    <string name="no_off_experience">No. of Year Experience</string>
+    <string name="please_enter_valid_mobiles">Please enter valida mobile number</string>
+    <string name="initiate_call">Patient will initiate the call</string>
+    <string name="ethnicity">Ethnicity</string>
+    <string name="what_is_your_ethnicity">What is your ethnicity?</string>
+    <string name="insurance_information">Insurance Information</string>
+    <string name="who_is_your_insurance_carrier">Who is your insurance carrier?</string>
+    <string name="what_insurance_plan_type_do_you_have">What insurance plan type do you have?</string>
+    <string name="what_is_your_member_identification_number">What is your member identification number?</string>
+    <string name="blood_type">Blood Type</string>
+    <string name="what_is_your_blood_type">What is your blood type?</string>
+    <string name="allergies">Allergies</string>
+    <string name="are_you_allergic_to_anything">Are you allergic to anything?</string>
+    <string name="please_list_your_allergies_separated_by_commas">If yes, Please list your allergies separated by commas?</string>
+    <string name="tobacco_use">Tobacco Use</string>
+    <string name="do_you_use_tobacco_products">Do you use tobacco products?</string>
+    <string name="toboccoproduct">If yes, which ones?</string>
+    <string name="how_often_do_you_use_hese_products">How often do you use these products?</string>
+    <string name="alcohol_use">Alcohol Use</string>
+    <string name="do_you_drink_alcohol">Do you drink alcohol?</string>
+    <string name="do_you_or_have_you_used_drugs_for_recreational_purposes">Do you or have you used drugs for recreational_purposes?</string>
+    <string name="how_often_do_you_use_drugs_for_recreational_purposes">How often do you use drugs for recreational purposes?</string>
+    <string name="family_medical_history">Family Medical History</string>
+    <string name="does_your_family_have_any_history">Does your family have any history of the following?: Heart Disease, Heart Attacks, Diabetes, Cancer, High Blood Pressure,                                                      Kidney Disease, Lung Disease, Strokes, Alzheimer’s/Dementia, Genetic Birth Disorder, Osteoporosis.</string>
+    <string name="family_disease">If so which one?</string>
+    <string name="persional_medical_history">Personal Medical History</string>
+    <string name="persional_history">Have you ever had Heart Disease, Heart Attacks, Diabetes, Cancer, High Blood Pressure, Kidney Disease, Lung Disease, Strokes, Alzheimer’s/Dementia, Genetic Birth Disorder, or Osteoporosis?</string>
+    <string name="persional_disease">If so which one?</string>
+    <string name="surgery">Surgery History</string>
+    <string name="have_you_ever_surgery">Have you ever had surgery?</string>
+    <string name="how_many_surgery">If yes, how many surgeries have you had?</string>
+    <string name="surgery_date">When was this surgery?</string>
+    <string name="which_body_part">Which body part was this surgery on?</string>
+    <string name="what_surgery_was"><![CDATA[What surgery was it?<]]></string>
+    <string name="drug_use"><![CDATA[Drug Use]]></string>
+    <string name="medicaldocument">Medical Document</string>
+    <string name="overall_hospitals">All Hospitals</string>
+    <string name="registered_hospitals">Registered</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="are_you_sure_want_send_rquest">Are you sure want to send request?</string>
+    <string name="docto_dictionary">Doctor Dictionary</string>
+    <string name="reset">Reset</string>
+    <string name="search">Search</string>
+    <string name="data_dictionary">Data Dictionary</string>
+    <string name="doctor_dictionary">Doctor Dictionary</string>
+
+    <string name="app_update_default_title">App Update</string>
+    <string name="app_update_default_description">Looks like you have an older\nversion of the app.\nPlease update to get latest\nfeatures and best experience.</string>
+    <string name="app_update_positive_text">UPDATE NOW</string>
+    <string name="favourite_hospital">Favourite Hospital</string>
+    <string name="please_enter_code">Please enter code</string>
+    <string name="myqrcode">My QR Code</string>
+    <string name="already_exist">Already exist</string>
+    <string name="download_wallpaper_successfully">Download succesfully</string>
+
+    <string name="permission_message_settings">Application would like to grant permission for share QR Code.Enable permission for Application settings.</string>
+    <string name="share_qrcode_via">Share QR code via</string>
+    <string name="clinic_address">Clinic Address</string>
+    <string name="please_enter_clinicaddress">Please enter clinic address</string>
+    <string name="writenote">Write note</string>
+    <string name="audionote">Audio note</string>
+    <string name="text_note">Text note</string>
+    <string name="please_select_doctor">Please select doctor</string>
+    <string name="MycareDictionary">MyCare Dictionary</string>
+    <string name="Pleaseuploadprescriptionimage">Please upload prescription image</string>
+    <string name="tommorow">Tomorrow</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="pleaseenter_text">Please enter text</string>
+    <string name="remark">Remark</string>
+    <string name="medical_remaark">Medical Remark</string>
+    <string name="patient_remark">Remark ?</string>
+    <string name="detalis">Details</string>
+    <string name="Name">Name</string>
+    <string name="Mobile">Mobile</string>
+    <string name="Email">Email</string>
+    <string name="comment">Comments</string>
+    <string name="add_comments">Please add your comments</string>
+    <string name="please_enter_comments">Please enter comments</string>
+    <string name="send">Send</string>
+    <string name="please_select_pharmacy_item">Please select pharmacy</string>
+    <string name="please_select_lab_item">Please select laboratory</string>
+    <string name="lablist">Laboratory</string>
+    <string name="pharmacy">Pharmacy</string>
+    <string name="eprescription">E-Prescription</string>
+    <string name="please_enter_eprescription">Please enter E-Prescription</string>
+    <string name="how_it_works">How it works</string>
+    <string name="prescription_date">Date of prescription :</string>
+    <string name="endDate">End Date</string>
+    <string name="startDate">Start Date</string>
+    <string name="enter_medical_details">Please enter medical details</string>
+    <string name="frequency">Frequency</string>
+    <string name="total_days">Total Days</string>
+    <string name="addmoreitem">Add more items</string>
+    <string name="days">Days</string>
+    <string name="medicine_name">Medicine Name</string>
+    <string name="please_enter_medicine_name">Please enter medicine name</string>
+    <string name="please_enter_morning_frequency">Please enter morning frequency</string>
+    <string name="please_enter_afternoon_frequency">Please enter afternoon frequency</string>
+    <string name="please_enter_eve_frequency">Please enter evening frequency</string>
+    <string name="please_enter_total_days">Please enter total days</string>
+    <string name="enter_test">Please add medical tests</string>
+    <string name="lab_test">Laboratory Test Name</string>
+    <string name="remarks">Remark:</string>
+    <string name="please_enter_test_name">Please enter lab test name</string>
+    <string name="please_enter_remark">Please enter remark</string>
+    <string name="switch_doctor_details">A doctor can offer consultation services to his/her patients as an individual doctor by tapping Individual and the submit button or as a doctor working for a hospital by tapping the hospital button and the submit button.</string>
+    <string name="switch_doctor">Switch from individual doctor to a hospital doctor.</string>
+    <string name="shownotification">All notifications for a doctor shows up here.</string>
+    <string name="wallet_showcase">This shows the amount a doctor has earned for the week.</string>
+    <string name="wallet">Wallet</string>
+    <string name="myoatient_details">A doctor would be able to see all  previous patient connected to him/her and also be able to accept or reject new consultation request, from new or old patient.</string>
+    <string name="my_prescription_details">A doctor can write and send prescriptions to patient and he/she can also view their old prescriptions.</string>
+    <string name="my_schedule_details">Doctors can view their scheduled appointments and approve or reject new patient booking appointment request from My Schedule.</string>
+    <string name="my_patients_documents_details">A doctor will be able to view medical documents uploaded by a patient . A doctor can send voice note to a patient by recording their own speech and can also sent text notes to a patient.</string>
+    <string name="my_note_details">From here, a doctor can view all the previous notes  he /she sent to patient.</string>
+    <string name="my_Hospital_details">The list of hospitals that have registered with Mycare India would be shown here. Doctors would be able to send connection request to their hospital. When the hospital admin accepts the request, the doctor’s name will be show on that Hospital doctors list on Mycare India Mobile Application.</string>
+    <string name="mycare_dictionary_details">A doctor can view their patient  either state and city wise. A doctor can also view pharmacy and laboratory state and city wise</string>
+    <string name="mycare_dictionary">MyCare Dictionary</string>
+    <string name="next">Next</string>
+    <string name="skip">Skip</string>
+    <string name="please_select_clinic">Please select doctor clinic</string>
+    <string name="abc">abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890@#$%^*.,()[]/-_</string>
+    <string name="texttype">abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
+    <string name="clinicname">abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890</string>
+    <string name="alphadigit">abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890</string>
+    <string name="name_vaalidation">abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ .</string>
+    <string name="pleasee_enter_minimum_charracter">Password should be minimum 8 character long.</string>
+    <string name="patient_name">Patient Name</string>
+    <string name="alpha_numeric_valida">abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890,.</string>
+    <string name="degree_validation">abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890 , . ()</string>
+    <string name="please_enter_correct">Please enter correct current Password</string>
+</resources>
